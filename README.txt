@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v2.6.1)
+SiteTopo Field – web app files (SiteTopo 3D v3.1)
 ====================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -87,6 +87,13 @@ New in v2.6
     consequence matrix, life rows R(LOL) = P(H) × P(S:H) × P(T:S) × V(D:T), summed per person against 10⁻⁵ per annum.
     Sensitivity check, editable matrix, Copy tables for Word and Export CSV. The tables are kept in the project file
     only – nothing about a job is in these web files.
+  - v3.1: step 9 remembers job folders; area videos get a section along the street. Phone screens unchanged.
+  - v3.0: area debrief videos (several neighbouring sites in one video). Phone screens unchanged.
+  - v2.9: debrief videos read the job folder (photos, final report and Form 55 pages, lab results, lot boundary). Phone screens unchanged.
+  - v2.8: step 9's story debrief (the red car and the hard-hat figure act out the visit). The phone screens are unchanged.
+  - v2.7: step 9 Videos – debrief and quote videos with captions and narration scripts, the plan editor for design plans
+    (transparent PNG, plan on aerial, georeferenced PNG) and a Scope, fee & timing Word document; a project file dropped
+    on step 6 opens the project. The phone screens are unchanged.
   - v2.6.1: a life row with an empty or invalid box shows "incomplete" (the person's total and the state too) instead
     of being left out; matrix cells show their colours; risks print the same everywhere and a total over 10⁻⁵ never
     prints as 10⁻⁵; the CSV keeps every digit; number columns no longer wrap in Word.
