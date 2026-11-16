@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.2)
+SiteTopo Field – web app files (SiteTopo 3D v3.3)
 =================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -81,6 +81,16 @@ On a computer (v2.3)
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
 
+New in v3.3 (computer)
+  - Lab bench numbers: a site › "Lab bench numbers" – type each sample's tins, blows and masses and the linear-
+    shrinkage lengths; the results and what to check show as you type. "Fill a copy of Template_3…" writes every
+    sample into a copy of the calc workbook (the template itself is not changed); "Copy for RAW DATA…" pastes one
+    sample into a workbook already in use; "Print bench sheets…" prints A4 bench sheets with the sample names.
+  - Photograph a filled-in bench sheet like a field sheet (Paper sheets › Scan a sheet / From photos): it is found
+    by its corner squares, each block is linked to its sample, and the sample's bench grid shows its block of the
+    photo. "Package for Claude" includes the bench sheets; Claude's transcription fills the numbers in for you to
+    check.
+
 New in v3.2
   - AR – the plan on the camera (Android phone with Chrome and "Google Play Services for AR"):
       1. Computer: open the project, place the drawing (step 1), Build surface (step 3), then step 4 › "AR pack for
@@ -117,6 +127,8 @@ New in v3.2
     again and lists what to check before the results go in the report – a tin far off the others, a wet mass below
     the dry mass or equal to the blow count, a moisture cell with a typed number, PL above LL, PL tins too far
     apart. A result with checks shows "⚠ n to check" on its sample.
+  - Report tables (computer): site › "Copy lab tables" puts the Laboratory results and Linear shrinkage tables on
+    the clipboard for Word; "Casagrande chart" draws every sample on one chart – Copy picture or Save picture.
   - Upload index.html and sw.js again (the other files are unchanged); the phone updates itself the next time the app
     is opened with signal.
 
