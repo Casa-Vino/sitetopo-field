@@ -1,5 +1,5 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.1)
-====================================================
+SiteTopo Field – web app files (SiteTopo 3D v3.2)
+=================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
 (or any static web host) and open the link on the phone: it installs to the home screen, works with no
@@ -80,6 +80,45 @@ On a computer (v2.3)
   - The same index.html is the full SiteTopo 3D on a computer. New in v2.3: the "Library" button – every logged site
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
+
+New in v3.2
+  - AR – the plan on the camera (Android phone with Chrome and "Google Play Services for AR"):
+      1. Computer: open the project, place the drawing (step 1), Build surface (step 3), then step 4 › "AR pack for
+         the phone…" and save the file into Google Drive › SiteTopo3D (it holds the site's address, lines, hole
+         positions and surface heights – no client names, photos or logs).
+      2. Phone: Field screen › "Open a site file…" (or the "AR – the plan on the camera" card › "Open an AR pack…")
+         › choose the file. It is kept on the phone for next time.
+      3. On site: tap AR › "Start AR (camera)". The overlay starts from GPS and the compass – a few metres out.
+         Aim the cross at the ground where you can see a feature that is on the drawing (a fence corner, a boundary
+         peg, a test hole, a drain bend), tap "Mark" and pick it from the list; do the same at a second feature 20 m
+         or more away. Position and heading are then fixed to those features. Only existing features are offered –
+         proposed works (swales, new lots) are shown but are not on the ground to mark yet.
+      4. "Show" switches feature types, walls and names on or off. Display only – not for set-out.
+    Phones without camera AR (and the computer: step 4 › "Preview AR here") show the same scene to walk round.
+  - Drawings with layers (computer): a CAD drawing PDF with layers shows only its property features (boundaries,
+    fences, drains and swales, dams, buildings, roads, service mains), and "Place automatically" lines it up with
+    the LIST parcels – no corners to pick.
+  - Keys fold away (tap "Key") and the site library closes once a site is opened, so the 3D view stays clear.
+  - Uploads go into the site library too. Phone: "Upload to Google Drive" also adds the site to the library kept on
+    the phone. Laptop: Uploads from the phone › Import (or Import all new) adds the sites to the library; the Library
+    panel lists what was added since the file was saved – "Save library…" writes "SiteTopo site library - all
+    sites.json" (keep it on your computer – never on GitHub: the repository is public), "Undo" takes the last add
+    out again. A site that is in the library from its report is never changed; a phone site is replaced only by a
+    newer record. The client's name and the photos are not put in the library.
+  - Moisture on scanned sheets. The sheet has two sets of moisture boxes: sands and gravels D / M / W, clays and silts
+    w<PL, w≈PL, w>PL, w≈LL (AS 1726). The app never takes the soil from the set ticked. When the layer already has a
+    texture and the tick is in the other set (M on a silty clay, w<PL on a clayey sand), the box shows orange and
+    the moisture is not filled in – tick the right box, or "Use the tick anyway". If the texture is typed later,
+    the hole's log and the layer screen point it out. Settings › "Sheet scans – moisture of clays and silts": how the
+    four boxes are written in the layer – as ticked (w<PL), the AS 1726 words (Moist, dry of plastic limit …), or
+    your own (e.g. "Slightly moist" for the w<PL box). For a clay or silt the layer's Moisture step also offers
+    w<PL, w≈PL, w>PL, w≈LL.
+  - Lab checks (computer): "Lab results from the calc workbook…" also works the bench numbers in RAW DATA through
+    again and lists what to check before the results go in the report – a tin far off the others, a wet mass below
+    the dry mass or equal to the blow count, a moisture cell with a typed number, PL above LL, PL tins too far
+    apart. A result with checks shows "⚠ n to check" on its sample.
+  - Upload index.html and sw.js again (the other files are unchanged); the phone updates itself the next time the app
+    is opened with signal.
 
 New in v2.6
   - Landslide risk (computer): step 8 and the Risk tab – the AGS (2007c) risk assessment. One row per mechanism ×
