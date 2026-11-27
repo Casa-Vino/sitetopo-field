@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.3)
+SiteTopo Field – web app files (SiteTopo 3D v3.4)
 =================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -80,6 +80,17 @@ On a computer (v2.3)
   - The same index.html is the full SiteTopo 3D on a computer. New in v2.3: the "Library" button – every logged site
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
+
+New in v3.4 – the Lab
+  - Lab bench sheet v2: one box per digit. "Print bench sheets…" prints it (A4, four samples a page). Write one digit
+    per box in pen; grams to two decimals with the whole grams ending at the printed point (28.36 → _ 2 8 . 3 6).
+  - Photograph it (Paper sheets › Scan a sheet / From photos – several at once is fine): the phone or laptop reads the
+    digits itself, no internet and no Claude needed. Every number shows over its cell – green read, orange not clear
+    (tap it to type it). Saving puts the numbers into the samples; numbers already typed are not replaced.
+  - A site › "Open the Lab ▸": every sample's results, its flow curve and tins, the shrinkage bar (curled / cracked /
+    broken, notes, photos of the tray), "Move these numbers to another sample…" for a tray labelled wrongly, the
+    Casagrande chart, the lab tables for the report and "Fill a copy of Template_3…".
+  - The bench grid: click a number to see its cell of the photo; Enter goes to the next number; "Keypad" for a tablet.
 
 New in v3.3 (computer)
   - Lab bench numbers: a site › "Lab bench numbers" – type each sample's tins, blows and masses and the linear-
