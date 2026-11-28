@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.4)
+SiteTopo Field – web app files (SiteTopo 3D v3.5)
 =================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -80,6 +80,16 @@ On a computer (v2.3)
   - The same index.html is the full SiteTopo 3D on a computer. New in v2.3: the "Library" button – every logged site
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
+
+New in v3.5 – Tasmanian geology (MRT)
+  - Building a site also loads the Mineral Resources Tasmania geology: 1:25 000 units where mapped, 1:250 000 in the
+    gaps, and the 1:25 000 faults. Step 6 › Geology shows the unit on the lot, its age, units nearby and the nearest
+    fault, with a geology sheet to preview or export.
+  - Overlay › MRT geology colours the map, the 3D view and the 2D plan with the units and their codes (with a key).
+    Click anywhere (What's here) for the unit's name, description and age.
+  - Report figures now makes Fig 6 (Fig6_Geology.png, 1:5000) with its caption.
+  - Offline: "Download geology data.bat" (or the full download) puts the geology in Data\GEOLOGY; it is also saved
+    in each project.
 
 New in v3.4 – the Lab
   - Lab bench sheet v2: one box per digit. "Print bench sheets…" prints it (A4, four samples a page). Write one digit
