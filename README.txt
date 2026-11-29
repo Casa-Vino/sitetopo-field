@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.5)
+SiteTopo Field – web app files (SiteTopo 3D v3.6)
 =================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -80,6 +80,15 @@ On a computer (v2.3)
   - The same index.html is the full SiteTopo 3D on a computer. New in v2.3: the "Library" button – every logged site
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
+
+New in v3.6 – lab photo boards
+  - Lab › Print shrinkage board… / Print Emerson board…: A4 boards printed with every sample's name on its slot –
+    five linear-shrinkage bars a page (millimetre scale, curled / cracked / broken boxes), four Emerson dishes a page
+    (class boxes 1–8). Lay the bars or dishes on the board, tick in pen, photograph it with Paper sheets › Scan a sheet.
+  - The board number is read from the squares under the page code; each slot is cut out as its own picture and filed
+    with its sample; the ticks set the bar's flags and the Emerson class (Lab table: new Emerson column).
+  - Lab › Save photo plates: captioned A4 plates (PNG, 200 dpi) of the bars and the dishes for the report.
+  - The layer editor says where Delete layer is (the last step, Class).
 
 New in v3.5 – Tasmanian geology (MRT)
   - Building a site also loads the Mineral Resources Tasmania geology: 1:25 000 units where mapped, 1:250 000 in the
