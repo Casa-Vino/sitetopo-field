@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.6.1)
+SiteTopo Field – web app files (SiteTopo 3D v3.6.2)
 =================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -80,6 +80,12 @@ On a computer (v2.3)
   - The same index.html is the full SiteTopo 3D on a computer. New in v2.3: the "Library" button – every logged site
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
+
+New in v3.6.2 – samples added after printing
+  - Bench sheets now remember which sample was printed in which block (the photo boards already did), so a sample
+    added later never shifts the sheets already printed.
+  - Print bench sheets… / Print photo boards…: once sheets were printed, a tick box offers only the samples not on
+    them, printed as the next sheet or board ("Sheet 8 of 8"); untick it to print the whole set again.
 
 New in v3.6.1 – safer photo-board scans, clearer merge
   - Photograph the bars out of their moulds, lying on the board, so each slot's printed name shows in its picture.
