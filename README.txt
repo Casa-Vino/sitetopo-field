@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.6)
+SiteTopo Field – web app files (SiteTopo 3D v3.6.1)
 =================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -80,6 +80,16 @@ On a computer (v2.3)
   - The same index.html is the full SiteTopo 3D on a computer. New in v2.3: the "Library" button – every logged site
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
+
+New in v3.6.1 – safer photo-board scans, clearer merge
+  - Photograph the bars out of their moulds, lying on the board, so each slot's printed name shows in its picture.
+  - If the board number cannot be read from its squares it has to be picked (it is no longer assumed to be board 1);
+    a number read from faint squares is flagged. The review always says what the board's top right should read
+    ("Board 3 of 6") and which samples its slots hold.
+  - Slots with nothing on them are found and left alone: a part-filled board (trays re-used) can be photographed
+    again later – only the slots with a bar or a dish get a new picture. Tap "slot n" to change it.
+  - Merging a site file: each value is shown "On this device" and "In the file"; the buttons read "Keep everything on
+    this device" and "Use everything in the file".
 
 New in v3.6 – lab photo boards
   - Lab › Print shrinkage board… / Print Emerson board…: A4 boards printed with every sample's name on its slot –
