@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.7)
+SiteTopo Field – web app files (SiteTopo 3D v3.7.1)
 =================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -80,6 +80,11 @@ On a computer (v2.3)
   - The same index.html is the full SiteTopo 3D on a computer. New in v2.3: the "Library" button – every logged site
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
+
+New in v3.7.1 – corrected report text without losing approvals
+  - Opening a corrected copy of a site (Replace or Merge) keeps your approval on every paragraph and table that did not
+    change. Changed ones show "changed by the last update" in Report › Text, and the section list says how many.
+  - Replace keeps photos that the file lists but does not carry, so a small file (record + new pictures) is enough.
 
 New in v3.7 – the report from the record
   - Site screen › Report › Open the report ▸: choose landslip or foundation. "Make the report draft (.docx)" builds the
