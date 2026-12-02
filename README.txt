@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.6.3)
+SiteTopo Field – web app files (SiteTopo 3D v3.7)
 =================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -80,6 +80,16 @@ On a computer (v2.3)
   - The same index.html is the full SiteTopo 3D on a computer. New in v2.3: the "Library" button – every logged site
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
+
+New in v3.7 – the report from the record
+  - Site screen › Report › Open the report ▸: choose landslip or foundation. "Make the report draft (.docx)" builds the
+    Word draft from the record: standards list, soil profile summary, a hole sheet per hole (core photo, log, DCP,
+    location), the laboratory section with CSIRO tables A–C, photo boards, your text and figures.
+  - Readiness check: Block items stop issue (missing core photo or purpose, layers that do not join, a texture outside the
+    field texture grades, text not approved…); Warn items to look at. Tap a hole in the list to go to it.
+  - Each hole has "For the report": its purpose (chips) and its core photo, cropped and turned to the core.
+  - Text: fixed template wording, plus your interpretation paragraphs and tables – edit, then Approve each.
+  - v3.6.4 (texture): only the Australian field texture grades are offered; gravel goes under Extras.
 
 New in v3.6.3 – laptop Field screen
   - The Field home screen draws at once. On the laptop the "Uploads from the phone" card checks the linked Google
