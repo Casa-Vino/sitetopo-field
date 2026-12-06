@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.7.1)
+SiteTopo Field – web app files (SiteTopo 3D v3.10)
 =================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -80,6 +80,17 @@ On a computer (v2.3)
   - The same index.html is the full SiteTopo 3D on a computer. New in v2.3: the "Library" button – every logged site
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
+
+New in v3.10 – coastal hazards in the report
+  - Site › Report: a "Coastal hazards" card. A foundation report is not ready until coastal hazards are checked – every
+    report comments on them, if only with a one-line screening statement.
+  - Coastal hazards screen: "Measure from the LIST layers" (laptop, data folder linked) measures the title and the test
+    holes against the LIST coastal layers: erosion band and component, inundation bands, storm tide 2100, sea level rise,
+    shoreline type. On the phone, pick the bands from LISTmap and measure on the laptop before issue.
+  - The program works out the tier (screening / brief / full coastal hazard report), the Tasmanian Planning Scheme
+    clauses that apply (C10 / C11, exemptions) and, for an Investigation Area, the band from the DPAC (2021) questions.
+  - Full reports: setting text, the conclusions the codes require (approve each), and the risk table (likelihood A–E ×
+    consequence 1–5). A band can be raised, never lowered below the mapped one.
 
 New in v3.7.1 – corrected report text without losing approvals
   - Opening a corrected copy of a site (Replace or Merge) keeps your approval on every paragraph and table that did not
