@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.10)
+SiteTopo Field – web app files (SiteTopo 3D v3.10.1)
 =================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -80,6 +80,10 @@ On a computer (v2.3)
   - The same index.html is the full SiteTopo 3D on a computer. New in v2.3: the "Library" button – every logged site
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
+
+New in v3.10.1 – a site with report text (S073) no longer shows "updated on the phone" after every import
+  - The laptop keeps the file exactly as received to compare with the next upload. Import such a site once more with
+    v3.10.1 and it reads "already here".
 
 New in v3.10 – coastal hazards in the report
   - Site › Report: a "Coastal hazards" card. A foundation report is not ready until coastal hazards are checked – every
