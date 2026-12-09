@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.10.1)
+SiteTopo Field – web app files (SiteTopo 3D v3.10.6)
 =================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -80,6 +80,24 @@ On a computer (v2.3)
   - The same index.html is the full SiteTopo 3D on a computer. New in v2.3: the "Library" button – every logged site
     from one file (SiteTopo site library - all sites.json), shown on the map, switched on or off, opened in 3D with the
     sites around it. v2.2 added step 6 › Coastal hazards & tides.
+
+New in v3.10.6 – Core Site Information filled in
+  - Site size from the title, a "No building plans provided" tick, and Services from the LIST layers.
+
+New in v3.10.5 – the MRT geology figure in foundation reports
+  - Drawn by the report after the geology commentary (units over the orthophoto, title, test holes, legend).
+
+New in v3.10.4 – "Draft from the record" for the geology commentary
+  - Report › Text › GEOLOGY COMMENTARY: writes a first draft in the house pattern (lab soils, refusal, textures and
+    bearing, field vs lab, MRT unit). Unapproved – read, edit, approve.
+
+New in v3.10.3 – Mapped geology from the MRT layer
+  - Report › Job inputs › "Look up from the MRT layer" fills Mapped geology (MRT 1:25 000) from the units on the title
+    (data folder on the laptop, the MRT web service on the phone). The geology commentary stays yours to write.
+
+New in v3.10.2 – "No Emerson testing on this job"
+  - Report › Readiness check: tick it when no Emerson tests were done. The Emerson Blocks go; the report says dispersion
+    was not assessed by laboratory testing.
 
 New in v3.10.1 – a site with report text (S073) no longer shows "updated on the phone" after every import
   - The laptop keeps the file exactly as received to compare with the next upload. Import such a site once more with
