@@ -1,17 +1,17 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.10.6)
-=================================================
+SiteTopo Field – web app files (SiteTopo 3D v3.17.1, 11 Dec 2026)
+=================================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
 (or any static web host) and open the link on the phone: it installs to the home screen, works with no
 signal, and updates itself when you upload a newer copy. Only the program goes on the web – your site
-records, photos and client details stay on the phone until you save a package.
+records, photos and client details stay on the device until you upload or save a package.
 
 Files (all of them go in the top level of the repository, keeping the icons folder):
   index.html            the program (opens in the Field screen on a phone, the full program on a computer)
   sw.js                 the offline helper (service worker) – keeps the app and saved maps on the phone
   manifest.webmanifest  name and icons for the home-screen app
   icons\                app icons
-  README.txt            this file
+  README.txt            this file (instructions only – the app never reads it)
 
 First upload (GitHub, in the browser)
   1. github.com › + (top right) › New repository › name: sitetopo-field › Public › Create repository.
@@ -22,19 +22,143 @@ First upload (GitHub, in the browser)
   5. After a minute or two the address shows at the top of the Pages screen:
        https://casa-vino.github.io/sitetopo-field/
 
+Updating later (new version from Claude)
+  - Repository › Add file › Upload files › drag in index.html and sw.js (and README.txt when it has changed)
+    › Commit changes. Same names – they replace the old ones. manifest.webmanifest and icons rarely change.
+  - Always upload index.html and sw.js together: sw.js carries the version the phone checks for.
+  - Wait a minute or two, then open SiteTopo on the phone with signal: it offers "Update now"
+    (or ⚙ › This device › Check for update). Records are kept.
+  - Check: the build code at the foot of the Field screen changes with every release (v3.17.1 is 2026-12-10-73ed7b77be);
+    on the laptop the version shows at the foot of the left-hand panel ("SiteTopo 3D v3.17.1").
+
 On the phone (Android, Chrome)
   - Open the address above, then ⋮ › "Add to Home screen" › Install. Open "SiteTopo" from the home screen.
+  - The Z13 (Windows) is the laptop: it always opens the full program, and its Field button opens the Field screen.
+    An Android tablet in Chrome's "Desktop site" mode would open the full program too – untick Desktop site, or open
+    https://casa-vino.github.io/sitetopo-field/?mode=field
+  - Two copies of SiteTopo on the Z13 keep separate settings and sites: SiteTopo3D.html opened from the X-Safe Folder,
+    and the web address in the browser. Use the same one every time (SiteTopo3D.html), or the Drive settings and sites
+    you expect will seem to have gone.
   - Allow location when asked, with "precise" location: Settings › Apps › Chrome › Permissions › Location ›
     "Use precise location" on (otherwise the app only gets about ±2 km). Outdoors expect about ±3–5 m.
-  - Settings (⚙) › "Protect storage" so Android never clears the records.
+  - ⚙ › This device › "Protect storage" so Android never clears the records. Do this on every device.
   - Before a site with poor signal: open the site while you have signal and tap "Save map for offline".
   - External GPS receiver: set its app as the phone's location source ("mock location" in Developer
     options); the accuracy chip at the top then shows the receiver's accuracy.
 
-Updating later (new version from Claude)
-  - Repository › Add file › Upload files › drag in the new files (same names – they replace the old ones)
-    › Commit changes. On the phone the app offers "Update now" the next time it is opened with signal
-    (or Settings › Check for update). Records are kept.
+Getting the records to the laptop – Google Drive upload
+  How it works: one Google script (yours, in script.google.com) receives uploads into the Drive folder SiteTopo3D.
+  Its address – the "Web app URL", ending in /exec – is saved in the browser on EACH device, not in your Google
+  account. So every phone is connected once, and again if its browser storage is cleared or a different
+  browser is used (Chrome and Samsung Internet keep separate records).
+
+  Where to find the script address (the Web app URL):
+    - Laptop: SiteTopo 3D › Field › ⚙ › "Google Drive upload" – the Web app URL box.
+    - script.google.com (the Google account that holds SiteTopo3D) › "SiteTopo Field upload" › Deploy ›
+      Manage deployments › copy the Web app URL. Use Manage deployments, NOT New deployment – a new deployment
+      makes a new address.
+
+  Connect a phone (about 2 minutes):
+    1. Laptop: Field › ⚙ › "Google Drive upload". Check the Web app URL box holds the address (paste it if empty).
+    2. Click "Save & test": it says "The script answers – scan the code with the phone" and shows a QR code.
+       If nothing happens, the box is empty – paste the address first.
+    3. On the phone that holds the sites, open the CAMERA app and point it at the QR code (don't take a
+       photo). Tap the link that pops up and open it in Chrome – the browser the sites were logged in.
+    4. SiteTopo opens on the Field screen and connects itself: "Google Drive upload works".
+    5. On that device: ⚙ › This device › "Protect storage".
+    6. Check any time: ⚙ › "Google Drive upload" › Test.
+    No laptop to hand: on the device, ⚙ › "Google Drive upload", paste the address › Save.
+
+  First set-up ever (done once; only redo if the script project is gone):
+    1. Laptop: script.google.com › New project. Delete what is there, paste the script ("Copy the script" on the
+       Google Drive upload screen), name it "SiteTopo Field upload" › Save.
+    2. Deploy › New deployment › type: Web app › Execute as: Me › Who has access: Anyone › Deploy.
+    3. Authorise access (Google warns the app is unverified because you wrote it: Advanced › Go to SiteTopo Field
+       upload › Allow), then copy the Web app URL and connect each device as above.
+    4. Install Google Drive for desktop on the laptop; then Field › "Link the uploads folder…" → the Drive folder
+       SiteTopo3D (uploads go there, one folder per site).
+  Treat the script address like a password: anyone who has it can add files to SiteTopo3D. Nothing else in your
+  Drive is touched, and nothing can be read through it.
+
+  Uploading:
+    - Phone: a site › "Upload to Google Drive", or "Upload all" on the site list. Each site goes record first
+      (logs, DCP counts, positions – on Drive within seconds), then the photos (about 5 seconds each on 4G). Keep
+      SiteTopo open until the bar finishes – the screen stays on. If you close it, the rest goes later by itself, and
+      at the latest when you next open the app with signal. With no signal the files wait on the device.
+    - Laptop: Field › "Uploads from the phone" lists new and updated sites, and sites still arriving › Import.
+      Photos that arrive after the import show as "more photos arrived" › Add photos. Then "Show in SiteTopo 3D"
+      or "Save to job folder…" (never overwrites a file – a second copy gets "(2)").
+    - Without Google Drive: site › "Save package (.zip)" (to Downloads), copy it to the laptop and drop it on
+      SiteTopo 3D.
+
+  If the upload stops working:
+    - Device lost its connection (no Drive button, or uploads fail): reconnect it from the laptop's QR code (above).
+      If the sites still show on the device, the records are safe.
+    - Z13: the Web app URL box on Field › ⚙ › "Google Drive upload" is empty: you are probably in the other copy of
+      SiteTopo (the web address instead of SiteTopo3D.html, or the reverse). Open the usual copy; or paste the address
+      from script.google.com › Manage deployments. Don't make a new script.
+    - "Save & test" does nothing: the Web app URL box is empty.
+    - The QR link opens SiteTopo but the sites are missing: it opened in a different browser – open the link in Chrome.
+    - "The address did not answer like the SiteTopo upload script": wrong address or Google account, or the deployment
+      was removed – copy the Web app URL again from Manage deployments.
+    - Laptop "Uploads from the phone" says Chrome did not answer about the folder: Link the folder again, or Unlink ›
+      Try again.
+
+New in v3.17.1 – Pre-visit sheet (laptop; phone until the first test is logged)
+  - Site screen › "Pre-visit sheet" card › "Make the pre-visit sheet" (also offered straight after "New job from the
+    email"). Opens in a new tab to print / Save as PDF, and is saved as "S0xx - Pre-visit sheet.html" in the job folder.
+  - Page 1: site details, FLAGS in red (title notations, landslide planning map, coastal bands), desk check (MRT geology,
+    landslide map, coastal, mapped services with distance and direction, provisional wind class) and the lot context map.
+  - Page 2: locality map, MRT geology map, a blank test plan (TH1–3, DCP1–3), on-site checklist and note lines.
+  - Page 3 (when the landslide planning map has anything in view): how much of the title each band covers, the bands and
+    their components over the orthophoto, and an on-site ground-movement checklist.
+  - Desk information only – not part of the report, no footing advice. Services as mapped in the LIST: confirm with BYDA.
+
+New in v3.17 – New job from the client's email (laptop, Chrome/Edge)
+  - Home screen › "+ New job from the email…": paste the email (or just the address) and/or drop files – the email
+    itself (Gmail › open it › ⋮ › "Download message" gives a .eml with every attachment), LIST title text or folio plan
+    PDFs, house plans, pictures.
+  - SiteTopo reads the address and lot, the client, the request date and, from a LIST "Result of search", the title,
+    council, owners and Schedule 2 notations (landslip proclamation, sewerage/water restrictions, easements, covenants –
+    flagged red). Check the details, then Create:
+      • site ID: an existing "S0xx <address>" folder in the X-Safe Folder keeps its ID; otherwise the next free ID;
+      • job folder "S0xx <address>, <suburb>" with "01 Client documents" and "Initial drafts";
+      • the LIST parcel (by title, else by the address point with the same street number);
+      • desk check (MRT geology, landslide map, coastal bands, services) and "S0xx - Site details.txt" in the job folder.
+  - Needs the X-Safe Folder connected (asked once) and the data folder linked or a signal. On the phone the record is
+    made without the folder.
+
+New in v3.16 to v3.16.10 – Form 55 from the report, self-drafting commentary (9 Dec 2026)
+  - Form 55 card (Report screen, foundation reports): fills your Form 55 template from the record (client, site, PID,
+    title, site class, wind class). "Draft Form 55 (.docx)" any time (DRAFT, unsigned, blanks in red). "Issue Form 55 –
+    signed…" saves Form-55_<no>_<date>_<Suburb>_<Address>.docx into X-Safe Folder\Form 55 Archive (never overwrites)
+    and a copy in the job folder. Connect the X-Safe Folder once for the next certificate number from the register.
+    Five-digit numbers are taken as six (10072 → 010072). Nothing about footings or inspections is added.
+  - Geology commentary and classification commentary draft themselves when the Report screen opens, while they are still
+    placeholders; unapproved until you approve them, never redrawn once edited or approved.
+  - Clause and reason: a suggestion shows in red when blank; "Use the suggested clause and reason" fills it. Check the
+    clause numbers against your copy of AS 2870-2011.
+  - An isolated single DCP value below 100 kPa no longer makes the suggestion Class P; it is reported as not governing.
+  - DCP field notes are tidied in the report captions (spelling, units, capitals); each change is listed as a Warn item.
+  - Report layout matches the issued S074 report (new pages, centred determinations, class line in bold red).
+
+New in v3.11 to v3.15 – new report figures (9 Dec 2026)
+  - Locality (v3.11): the region with the site pinned and a local-area inset, after Core Site Information.
+  - Placeholders print red and bold in the Word draft (v3.11.1).
+  - Lot context (v3.12): title, neighbours, house numbers, services with callouts. Report › Figures › "Arrange
+    callouts…" to drag the boxes (v3.13).
+  - Then and now (v3.13): the recent orthophoto beside the earliest LIST historic aerial decade covering the title.
+  - Section with nearby holes (v3.14): A–A′ down the fall of the ground with strip logs from this job and earlier jobs
+    within 600 m. Report › Figures › section › "Choose the section line…".
+  - 3D context (v3.15, trial): needs the site open in SiteTopo 3D with its surface built; 3D tab › "Use this view in the
+    report" keeps a camera.
+  - Figures need signal (or the data folder) – without it the draft shows a red [[figure not available]] placeholder.
+
+New in v3.10.7 and v3.10.8 – wind classification suggested (interim: Monier guide)
+  - Report › Job inputs › Wind › "Work out the wind class (Monier guide, interim)" fills region, terrain, shielding,
+    topography, wind class and Vh,u with the reasons, leaning onerous near boundaries; checked against AS/NZS 1170.2:2011
+    Section 4 (v3.10.8). Tick "I have checked the wind inputs" – the Readiness check warns until you do.
+  - Trees and inland water are not counted – check the aerial.
 
 Logging test holes (v1.6)
   - Hole › "+ Layer": one step at a time – Depth, Horizon, Colour (Munsell page: tap the chip, the name fills in),
@@ -283,17 +407,3 @@ Your records are safe
     you work, and straight away when the app goes into the background).
   - Site › "Earlier versions…": copies kept on the phone (when opened, every few minutes, before anything is deleted);
     Restore brings one back. Settings › "Recover a deleted site" brings back a deleted site's logs.
-
-Getting the records to the laptop – Google Drive upload (set up once)
-  - On the laptop: SiteTopo 3D › Field › ⚙ › "Google Drive upload" and follow its four steps (copy the script
-    into script.google.com, deploy it as a Web app, paste its address, scan the code with the phone).
-  - Install Google Drive for desktop on the laptop; then Field › "Link the uploads folder…" → your Drive
-    folder SiteTopo3D (uploads go there, one folder per site).
-  - Phone: a site › "Upload to Google Drive", or "Upload all" on the site list. Each site goes record first (logs,
-    DCP counts, positions – on Drive within seconds), then the photos (about 5 seconds each on 4G). Keep SiteTopo
-    open until the bar finishes – the screen stays on. If you close it, the rest goes later by itself, and at
-    the latest when you next open the app with signal. With no signal the files wait on the phone.
-  - Laptop: Field › "Uploads from the phone" lists new and updated sites, and sites still arriving › Import.
-    Photos that arrive after the import show as "more photos arrived" › Add photos. Then "Show in SiteTopo 3D"
-    or "Save to job folder…" (never overwrites a file – a second copy gets "(2)").
-  Without Google Drive: site › "Save package (.zip)" (to Downloads), copy it to the laptop and drop it on SiteTopo 3D.
