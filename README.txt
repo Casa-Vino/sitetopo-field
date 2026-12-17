@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.17.1, 11 Dec 2026)
+SiteTopo Field – web app files (SiteTopo 3D v3.18.2, 15 Dec 2026)
 =================================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -28,8 +28,8 @@ Updating later (new version from Claude)
   - Always upload index.html and sw.js together: sw.js carries the version the phone checks for.
   - Wait a minute or two, then open SiteTopo on the phone with signal: it offers "Update now"
     (or ⚙ › This device › Check for update). Records are kept.
-  - Check: the build code at the foot of the Field screen changes with every release (v3.17.1 is 2026-12-10-73ed7b77be);
-    on the laptop the version shows at the foot of the left-hand panel ("SiteTopo 3D v3.17.1").
+  - Check: the build code at the foot of the Field screen changes with every release (v3.18.2 is 2026-12-15-4a5e0d203a);
+    on the laptop the version shows at the foot of the left-hand panel ("SiteTopo 3D v3.18.2").
 
 On the phone (Android, Chrome)
   - Open the address above, then ⋮ › "Add to Home screen" › Install. Open "SiteTopo" from the home screen.
@@ -103,6 +103,26 @@ Getting the records to the laptop – Google Drive upload
       was removed – copy the Web app URL again from Manage deployments.
     - Laptop "Uploads from the phone" says Chrome did not answer about the folder: Link the folder again, or Unlink ›
       Try again.
+
+New in v3.18.2 – the pre-visit sheet lists the coastal flag once (it appeared twice, in two wordings); no stray
+  "null" under "Not measured yet." in Report › Coastal hazards before Measure is run.
+
+New in v3.18.1 – easement types as the LIST holds them (Pole right, H.E.C., electricity and powerline easements
+  flagged as power easements); the lot map legend sized to its labels. Checked against the live LIST.
+
+New in v3.18 – desk check: easements, power lines, earlier jobs nearby (15 Dec 2026)
+  - New job (Site details.txt) and the pre-visit sheet also look up:
+      • LIST easements on and beside the title (type, share of the title, which part) – a wayleave / electricity
+        easement is flagged with TasNetworks' rules (no buildings or habitable structures inside a transmission line
+        easement; decks, verandas, excavation and fill need written permission – 1300 137 008). The LIST layer is not
+        complete: the folio plan and the Schedule of Easements are the record;
+      • transmission lines within 200 m (Geoscience Australia national map, positions approximate; flagged within 40 m);
+      • TasNetworks high voltage as well as low voltage (v3.17 named only the LV line when there was one); an HV line
+        on or within 6 m of the title, an LV line through it, or an underground cable across it is flagged;
+      • earlier jobs within 300 m (site library and this device), with date, holes, DCPs and refusal depths.
+  - Pre-visit lot map: easements hatched and labelled, transmission lines dashed violet; page 1 stays one A4 page.
+  - Desk information only – no footing advice. Transmission lines, and easements without a data-folder copy, need a
+    signal.
 
 New in v3.17.1 – Pre-visit sheet (laptop; phone until the first test is logged)
   - Site screen › "Pre-visit sheet" card › "Make the pre-visit sheet" (also offered straight after "New job from the
