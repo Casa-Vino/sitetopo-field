@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.18.2, 15 Dec 2026)
+SiteTopo Field – web app files (SiteTopo 3D v3.19.2, 21 Dec 2026)
 =================================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -28,8 +28,8 @@ Updating later (new version from Claude)
   - Always upload index.html and sw.js together: sw.js carries the version the phone checks for.
   - Wait a minute or two, then open SiteTopo on the phone with signal: it offers "Update now"
     (or ⚙ › This device › Check for update). Records are kept.
-  - Check: the build code at the foot of the Field screen changes with every release (v3.18.2 is 2026-12-15-4a5e0d203a);
-    on the laptop the version shows at the foot of the left-hand panel ("SiteTopo 3D v3.18.2").
+  - Check: the build code at the foot of the Field screen changes with every release (v3.19.2 is 2026-12-20-6da112);
+    on the laptop the version shows at the foot of the left-hand panel ("SiteTopo 3D v3.19.2").
 
 On the phone (Android, Chrome)
   - Open the address above, then ⋮ › "Add to Home screen" › Install. Open "SiteTopo" from the home screen.
@@ -103,6 +103,22 @@ Getting the records to the laptop – Google Drive upload
       was removed – copy the Web app URL again from Manage deployments.
     - Laptop "Uploads from the phone" says Chrome did not answer about the folder: Link the folder again, or Unlink ›
       Try again.
+
+New in v3.19.2 – a request that mentions a landslip (or landslide) report ticks "Landslip hazard assessment requested"
+  in New job (untick it if it is wrong). The record keeps it, Site details.txt says so, and the pre-visit sheet adds a
+  landslip assessment page: the bands and components on and within 200 m of the title, an identify point (MGA), the
+  title and easements, what to ask the client for, the field checks, and what the Determination and the Landslip
+  Hazard Code ask of the report. The site screen's Pre-visit sheet card has the same tick, for older sites.
+
+New in v3.19.1 – an issued Form 55 is named with its site ID at the end (Form-55_010075_<date>_<suburb>_<address>_S079.docx),
+  so the projects register's new Site ID column (AD) fills itself when the Run Check adds the certificate. Laptop only;
+  nothing else changes.
+
+New in v3.19 – job folders in X-Safe Folder\01 Jobs (New job makes 01 Client documents … 06 Issued inside;
+  older folders are still found by their site ID), the Form 55 Archive in 00 Master registers, files saved straight
+  into the job folder, and Close the job (the final-stage check that writes "Job closed.txt"). Samples: each job
+  starts at A (the bag reads S079-A); a Drying tray field with the time it went in (Lab › Drying trays); bench
+  sheets and photo boards print the name and tray; a cup from another tray is flagged.
 
 New in v3.18.2 – the pre-visit sheet lists the coastal flag once (it appeared twice, in two wordings); no stray
   "null" under "Not measured yet." in Report › Coastal hazards before Measure is run.
