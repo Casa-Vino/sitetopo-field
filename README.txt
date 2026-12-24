@@ -1,4 +1,4 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.19.2, 21 Dec 2026)
+SiteTopo Field – web app files (SiteTopo 3D v3.20.1, 24 Dec 2026)
 =================================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
@@ -28,8 +28,8 @@ Updating later (new version from Claude)
   - Always upload index.html and sw.js together: sw.js carries the version the phone checks for.
   - Wait a minute or two, then open SiteTopo on the phone with signal: it offers "Update now"
     (or ⚙ › This device › Check for update). Records are kept.
-  - Check: the build code at the foot of the Field screen changes with every release (v3.19.2 is 2026-12-20-6da112);
-    on the laptop the version shows at the foot of the left-hand panel ("SiteTopo 3D v3.19.2").
+  - Check: the build code at the foot of the Field screen changes with every release (v3.20.1 is 2026-12-24-6b0979);
+    on the laptop the version shows at the foot of the left-hand panel ("SiteTopo 3D v3.20.1").
 
 On the phone (Android, Chrome)
   - Open the address above, then ⋮ › "Add to Home screen" › Install. Open "SiteTopo" from the home screen.
@@ -77,8 +77,27 @@ Getting the records to the laptop – Google Drive upload
        upload › Allow), then copy the Web app URL and connect each device as above.
     4. Install Google Drive for desktop on the laptop; then Field › "Link the uploads folder…" → the Drive folder
        SiteTopo3D (uploads go there, one folder per site).
-  Treat the script address like a password: anyone who has it can add files to SiteTopo3D. Nothing else in your
-  Drive is touched, and nothing can be read through it.
+  Treat the script address like a password: anyone who has it can add files to SiteTopo3D. Jobs waiting in
+  SiteTopo3D › _To phone can only be taken with the pickup key; nothing else in your Drive is touched or can be read
+  through it.
+
+  Jobs from the laptop to the phone (v3.20) – instead of copying a .zip:
+    - Laptop: Jobs (board) › the job's "Send to phone", or the site › "Send to phone" (next to Save package). The job
+      goes into Google Drive › SiteTopo3D › _To phone.
+    - Phone, with signal: Field home › "From the laptop" › Take it. The job opens on the phone; in Drive the file
+      moves to _To phone › Taken (nothing is deleted). "Check again" looks for jobs sent since.
+    - After the visit, upload from the phone as usual. The laptop merges the upload into its copy and keeps the
+      corrections made on the laptop since the job was sent.
+    - Taking a job needs the pickup key. It is written into the script and carried to the phone by the laptop's QR
+      code; a phone connected before v3.20 says "scan the code on the laptop once more".
+
+  Updating a script set up before v3.20 (once; the address stays the same):
+    1. Laptop: Field › ⚙ › "Google Drive upload (phone ⇄ laptop)" › Copy the script.
+    2. script.google.com › "SiteTopo Field upload" › select all the old code, paste over it › Save.
+    3. Deploy › Manage deployments › ✎ (Edit) › Version: New version › Deploy. (Not New deployment – that makes a new
+       address.)
+    4. Laptop: Save & test – it should say "Script version 2". Then scan the QR code with the phone again.
+    Until then the laptop can still send (the job waits in _To phone) and uploads from the phone work as before.
 
   Uploading:
     - Phone: a site › "Upload to Google Drive", or "Upload all" on the site list. Each site goes record first
@@ -103,6 +122,23 @@ Getting the records to the laptop – Google Drive upload
       was removed – copy the Web app URL again from Manage deployments.
     - Laptop "Uploads from the phone" says Chrome did not answer about the folder: Link the folder again, or Unlink ›
       Try again.
+
+New in v3.20.1 (24 Dec 2026)
+  - DCP: "Rods stuck – left in the ground" on the DCP screen. The record keeps it; the DCP tables, the site observations,
+    the map file, the hole card, the GIS export, the report's DCP table and the geology commentary draft say so, and the
+    job board notes it. Say what was left (cone and rods, cut off at ground level …) in the DCP note.
+  - Merging the phone's upload when the laptop has no copy of what the phone started from (a job sent to the phone as a
+    .zip, or one from before v2.5): a value only one side has – the Google Drive folder the phone records, a client
+    typed on the laptop, a report begun on the laptop – is kept without asking. Only values changed on both sides are
+    listed, and the note says why.
+
+New in v3.20 – the job board and Send to phone (23 Dec 2026)
+  - Laptop: Field home › Jobs (board) – every job in 01 Jobs with its stages (request, desk check, field, lab,
+    report, Form 55, invoice, closed), the one next step, and what does not line up (no record on this computer, two
+    records with one number, the folder's lot against the title's, a Form 55 missing from the archive or the
+    register, a register row without a Site ID). Read from the job folders, the records, the Form 55 Archive and the
+    projects register; looking writes nothing.
+  - Send to phone through Google Drive (above). The upload script needs the one-time update to version 2.
 
 New in v3.19.2 – a request that mentions a landslip (or landslide) report ticks "Landslip hazard assessment requested"
   in New job (untick it if it is wrong). The record keeps it, Site details.txt says so, and the pre-visit sheet adds a
