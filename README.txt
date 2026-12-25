@@ -1,5 +1,5 @@
-SiteTopo Field – web app files (SiteTopo 3D v3.20.1, 24 Dec 2026)
-=================================================================
+SiteTopo Field – web app files (SiteTopo 3D v3.21, 24 Dec 2026)
+===============================================================
 
 These files are the SiteTopo 3D program set up as a web app for the phone. Put them on GitHub Pages
 (or any static web host) and open the link on the phone: it installs to the home screen, works with no
@@ -28,8 +28,8 @@ Updating later (new version from Claude)
   - Always upload index.html and sw.js together: sw.js carries the version the phone checks for.
   - Wait a minute or two, then open SiteTopo on the phone with signal: it offers "Update now"
     (or ⚙ › This device › Check for update). Records are kept.
-  - Check: the build code at the foot of the Field screen changes with every release (v3.20.1 is 2026-12-24-6b0979);
-    on the laptop the version shows at the foot of the left-hand panel ("SiteTopo 3D v3.20.1").
+  - Check: the build code at the foot of the Field screen changes with every release (v3.21 is 2026-12-24-b8d5eb);
+    on the laptop the version shows at the foot of the left-hand panel ("SiteTopo 3D v3.21").
 
 On the phone (Android, Chrome)
   - Open the address above, then ⋮ › "Add to Home screen" › Install. Open "SiteTopo" from the home screen.
@@ -77,11 +77,32 @@ Getting the records to the laptop – Google Drive upload
        upload › Allow), then copy the Web app URL and connect each device as above.
     4. Install Google Drive for desktop on the laptop; then Field › "Link the uploads folder…" → the Drive folder
        SiteTopo3D (uploads go there, one folder per site).
-  Treat the script address like a password: anyone who has it can add files to SiteTopo3D. Jobs waiting in
-  SiteTopo3D › _To phone can only be taken with the pickup key; nothing else in your Drive is touched or can be read
-  through it.
+  Treat the script address like a password: anyone who has it can add files to SiteTopo3D. The jobs in
+  SiteTopo3D › _To phone and _Laptop can only be read, or written, with the pickup key; nothing else in your Drive is
+  touched or can be read through it.
 
-  Jobs from the laptop to the phone (v3.20) – instead of copying a .zip:
+  The phone and the laptop by themselves (v3.21, script version 3):
+    - Laptop: every open job (an S number, not closed, changed in the last 60 days) is kept in Google Drive ›
+      SiteTopo3D › _Laptop as its record (no photos) and sent again whenever it changes – when Field home opens,
+      straight after New job, and every few minutes while SiteTopo is open. A job that closes moves to _Laptop › Old.
+    - Phone: when SiteTopo opens on Field home with signal, new and changed jobs come in by themselves. The From the
+      laptop card says what came in. Anything changed here and on the laptop, or removed on one side, waits there for
+      Review (the usual list of differences).
+    - Laptop: when Field home opens, new and updated uploads from the phone come in by themselves, merged with the
+      corrections made on the laptop, and are filed in the job's 03 Field. Anything to decide waits for Review.
+    - Never by themselves: a value changed on both devices, or a hole, DCP, sample or photo removed on one of them.
+      Review shows the list of differences, as before. The laptop's report, lab results, desk check and Close the job
+      always come from the laptop. Each merge first keeps the previous copy under Earlier versions.
+    - Each phone or tablet uploads into its own folder – SiteTopo3D › S098 4 Two Way (Phone 7KQ) – so two devices on
+      one job never replace each other's files; the laptop merges each in turn. The phone's ⚙ › Google Drive upload
+      shows its name. (Sites uploaded before v3.21 keep their folder.)
+    - A job that came from the laptop is not one more site to upload: Upload all counts it once it is changed on the
+      phone.
+    - The switches: laptop Field › ⚙ › Google Drive upload (Keep the open jobs on the phone; Bring in the phone's
+      uploads by themselves); phone ⚙ › Google Drive upload (Take the laptop's open jobs by themselves).
+    - Photos still travel only from the phone to the laptop. To send a job with its photos, use Send to phone (below).
+
+  Jobs from the laptop to the phone by hand (v3.20) – Send to phone:
     - Laptop: Jobs (board) › the job's "Send to phone", or the site › "Send to phone" (next to Save package). The job
       goes into Google Drive › SiteTopo3D › _To phone.
     - Phone, with signal: Field home › "From the laptop" › Take it. The job opens on the phone; in Drive the file
@@ -91,13 +112,14 @@ Getting the records to the laptop – Google Drive upload
     - Taking a job needs the pickup key. It is written into the script and carried to the phone by the laptop's QR
       code; a phone connected before v3.20 says "scan the code on the laptop once more".
 
-  Updating a script set up before v3.20 (once; the address stays the same):
+  Updating a script set up before v3.21 (once; the address stays the same):
     1. Laptop: Field › ⚙ › "Google Drive upload (phone ⇄ laptop)" › Copy the script.
     2. script.google.com › "SiteTopo Field upload" › select all the old code, paste over it › Save.
     3. Deploy › Manage deployments › ✎ (Edit) › Version: New version › Deploy. (Not New deployment – that makes a new
        address.)
-    4. Laptop: Save & test – it should say "Script version 2". Then scan the QR code with the phone again.
-    Until then the laptop can still send (the job waits in _To phone) and uploads from the phone work as before.
+    4. Laptop: Save & test – it should say "Script version 3". Then scan the QR code with the phone (and the tablet)
+       again: it gives the phone the pickup key.
+    Until then uploads from the phone work as before; nothing goes to the phone by itself.
 
   Uploading:
     - Phone: a site › "Upload to Google Drive", or "Upload all" on the site list. Each site goes record first
@@ -122,6 +144,15 @@ Getting the records to the laptop – Google Drive upload
       was removed – copy the Web app URL again from Manage deployments.
     - Laptop "Uploads from the phone" says Chrome did not answer about the folder: Link the folder again, or Unlink ›
       Try again.
+
+New in v3.21 – the phone and the laptop by themselves (24 Dec 2026)
+  - The laptop keeps its open jobs on the phone, and brings the phone's uploads in by itself (above). The upload script
+    needs the one-time update to version 3, and each phone a new scan of the laptop's code.
+  - What the two sides last had in common is kept on each side, so a merge only asks about a value changed on both,
+    or something removed on one. A removal is never carried over by itself any more: a newer copy (an upload, Open a
+    site file, Take it) is merged rather than put in place wholesale, and Review always shows the list.
+  - Each phone or tablet uploads into a Drive folder of its own (two devices on one job never replace each other's
+    files), and the laptop keeps what came from each.
 
 New in v3.20.1 (24 Dec 2026)
   - DCP: "Rods stuck – left in the ground" on the DCP screen. The record keeps it; the DCP tables, the site observations,
